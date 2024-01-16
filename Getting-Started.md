@@ -28,7 +28,7 @@ A distinctive feature of Sublime Text is the embedded terminal at the bottom of 
 * Multiple Selections: Hold down Ctrl (Windows/Linux) or Cmd (Mac) and click in different locations for multiple selections.
 ## File Operations 
 ### Opening a file
-1. Select File > Open menu to open an existing file.
+1. Select File > Open File menu to open an existing file.
 1. Or use Ctrl+O (Windows/Linux) or Cmd+O (Mac) shortcut to open an existing file.
 ### Creating a new file 
 1. Select File > New File to create a new file.
