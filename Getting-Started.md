@@ -13,6 +13,8 @@ The central area of the window is the editing area, where you compose and edit y
 ![https://github.com/nitika154/gupta15nitika/blob/main/Editing%20Area.png](https://github.com/nitika154/gupta15nitika/blob/main/Editing%20Area.png)
 * Minimap:
 The minimap on the right side of the window provides a visual representation of your entire document. Quickly scroll and locate specific sections by interacting with the minimap.
+
+   ![https://github.com/nitika154/gupta15nitika/blob/main/Minimap.png](https://github.com/nitika154/gupta15nitika/blob/main/Minimap.png)
 * Status Bar:
 At the bottom of the window is the status bar. It displays essential information, such as the file type, encoding, line endings, and indentation settings. It also features a zoom control for adjusting text size.
 * Embedded Terminal:
