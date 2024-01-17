@@ -21,6 +21,7 @@ At the bottom of the window is the status bar. It displays essential information
    ![https://github.com/nitika154/gupta15nitika/blob/main/Status%20Bar.png](https://github.com/nitika154/gupta15nitika/blob/main/Status%20Bar.png)
 * Embedded Terminal:
 A distinctive feature of Sublime Text is the embedded terminal at the bottom of the window. This terminal allows you to run and view the output of your programs directly within the editor, enhancing the development workflow.
+![https://github.com/nitika154/gupta15nitika/blob/main/Embedded%20terminal.png](https://github.com/nitika154/gupta15nitika/blob/main/Embedded%20terminal.png)
 ## Editing in Sublime Text
 ### Typing and Deleting Text
 * Typing: Position the cursor and start typing to insert text.
