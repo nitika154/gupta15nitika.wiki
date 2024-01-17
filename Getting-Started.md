@@ -17,6 +17,8 @@ The minimap on the right side of the window provides a visual representation of 
    ![https://github.com/nitika154/gupta15nitika/blob/main/Minimap.png](https://github.com/nitika154/gupta15nitika/blob/main/Minimap.png)
 * Status Bar:
 At the bottom of the window is the status bar. It displays essential information, such as the file type, encoding, line endings, and indentation settings. It also features a zoom control for adjusting text size.
+
+   ![https://github.com/nitika154/gupta15nitika/blob/main/Status%20Bar.png](https://github.com/nitika154/gupta15nitika/blob/main/Status%20Bar.png)
 * Embedded Terminal:
 A distinctive feature of Sublime Text is the embedded terminal at the bottom of the window. This terminal allows you to run and view the output of your programs directly within the editor, enhancing the development workflow.
 ## Editing in Sublime Text
