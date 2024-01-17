@@ -10,6 +10,7 @@ The sidebar on the left side of the window provides an organized view of your pr
   ![https://github.com/nitika154/gupta15nitika/blob/main/Side%20Bar.png](https://github.com/nitika154/gupta15nitika/blob/main/Side%20Bar.png)
 * Editing Area:
 The central area of the window is the editing area, where you compose and edit your text, code, or documents. 
+![https://github.com/nitika154/gupta15nitika/blob/main/Editing%20Area.png](https://github.com/nitika154/gupta15nitika/blob/main/Editing%20Area.png)
 * Minimap:
 The minimap on the right side of the window provides a visual representation of your entire document. Quickly scroll and locate specific sections by interacting with the minimap.
 * Status Bar:
