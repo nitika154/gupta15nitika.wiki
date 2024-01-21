@@ -3,3 +3,4 @@
 1. [Target Audience](Introduction#target-audience)
 1. [Installation](Installation#installation)
 1. [Getting Started](Getting-Started#getting-started)
+1. [Editing in Sublime Text](Editing-and-File-Operations-in-Sublime-Text#editing-in-sublime-text)
