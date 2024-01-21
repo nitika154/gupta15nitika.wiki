@@ -22,8 +22,6 @@ Sublime Text navigation features help users move around within a document or pro
 * **Multiple Selections**
   * Hold the Ctrl (Windows/Linux) or Cmd (Mac) key and click in different locations to create multiple selections.
   * Press Ctrl+D (Windows/Linux) or Cmd+D (Mac) to select the next occurrence of the current word.
-* **Distraction-Free Mode**
-  * Press Shift+Alt+Enter to enter Distraction Free Mode for a focused writing environment.
 ## Searching in Sublime Text
 The search feature allows users to find specific text within a document or across multiple files in a project. 
 ### Basic Search within a file
