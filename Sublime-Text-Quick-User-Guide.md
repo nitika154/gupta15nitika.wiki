@@ -8,3 +8,4 @@
 1. [Navigation and Search](Navigation-and-Search#navigation-and-search)
 1. [Customization](Customization#customization)
 1. [Package Control](Package-Control#package-control)
+1. [Troubleshooting and Support](Troubleshooting-and-Support#troubleshooting-and-support)
