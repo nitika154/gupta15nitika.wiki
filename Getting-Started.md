@@ -2,7 +2,7 @@
 ## Interface Overview
 Upon launching the Sublime Text, a clean and minimalistic interface opens. The following are the main components:
 
-**a)** Menu Bar
+**a)** Menu Bar:
 The menu bar's location is at the top of the window. It includes File, Edit, Selection, Find, View, Goto, Tools, Project, Preferences, and Help. These menus contain a range of commands and options to manage your work within Sublime Text.
 
 **b)** Sidebar: 
