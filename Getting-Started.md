@@ -19,3 +19,5 @@ At the bottom of the window is the status bar. It displays essential information
 
 **f)** Embedded Terminal:
 A distinctive feature of Sublime Text is the embedded terminal at the bottom of the window. This terminal allows you to run and view the output of your programs directly within the editor, enhancing the development workflow.
+
+![](https://github.com/nitika154/gupta15nitika/blob/main/Interface.png)
