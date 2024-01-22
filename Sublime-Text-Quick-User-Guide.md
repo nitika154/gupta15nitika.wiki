@@ -6,3 +6,4 @@
 1. [Editing in Sublime Text](Editing-and-File-Operations-in-Sublime-Text#editing-in-sublime-text)
 1. [File Operations](Editing-and-File-Operations-in-Sublime-Text#file-operations)
 1. [Navigation and Search](Navigation-and-Search#navigation-and-search)
+1. [Customization](Customization#customization)
