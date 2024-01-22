@@ -7,3 +7,4 @@
 1. [File Operations](Editing-and-File-Operations-in-Sublime-Text#file-operations)
 1. [Navigation and Search](Navigation-and-Search#navigation-and-search)
 1. [Customization](Customization#customization)
+1. [Package Control](Package-Control#package-control)
